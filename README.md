@@ -88,6 +88,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0038-count-and-say) |
 | [0151-reverse-words-in-a-string](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0151-reverse-words-in-a-string) |
@@ -198,6 +199,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0042-trapping-rain-water) |
 ## Monotonic Stack
 |  |
@@ -257,4 +259,8 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0876-middle-of-the-linked-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
