@@ -204,6 +204,7 @@
 | [0020-valid-parentheses](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0155-min-stack](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0155-min-stack) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 ## Monotonic Stack
 |  |
@@ -250,6 +251,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0303-range-sum-query-immutable) |
 ## Counting
 |  |
