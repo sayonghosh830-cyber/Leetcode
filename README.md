@@ -39,6 +39,7 @@
 | [0287-find-the-duplicate-number](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0622-design-circular-queue](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0622-design-circular-queue) |
 | [0704-binary-search](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0724-find-pivot-index) |
@@ -253,6 +254,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0622-design-circular-queue](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0622-design-circular-queue) |
 ## Counting
 |  |
 | ------- |
@@ -266,6 +268,7 @@
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0237-delete-node-in-a-linked-list) |
+| [0622-design-circular-queue](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Bracket Sequences
 |  |
@@ -275,4 +278,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Queue
+|  |
+| ------- |
+| [0622-design-circular-queue](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0622-design-circular-queue) |
 <!---LeetCode Topics End-->
