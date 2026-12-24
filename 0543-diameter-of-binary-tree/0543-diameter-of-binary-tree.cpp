@@ -11,15 +11,17 @@
  */
 class Solution {
 public:
-    int height(TreeNode* root){
+    int diameter = 0;
+    int height(TreeNode* root) {
         if(root == NULL) return -1;
-        return 1 + max(height(root->left),height(root->right));
+        int lh = height(root->left);
+        int rh = height(root->right);
+        diameter = max(diameter, lh + rh + 2);
+        return 1 + max(lh, rh);
     }
     int diameterOfBinaryTree(TreeNode* root) {
-        if(root == NULL) return 0;
-        int Leftdiam = diameterOfBinaryTree(root->left);
-        int rightdiam = diameterOfBinaryTree(root->right);
-        int currdiam = height(root->left) + height(root->right) + 2;
-        return max(currdiam,max(Leftdiam,rightdiam));
+        diameter = 0;
+        height(root);
+        return diameter;
     }
 };
