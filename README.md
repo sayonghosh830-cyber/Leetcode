@@ -98,6 +98,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/2483-minimum-penalty-for-a-shop) |
 ## Prefix Sum
 |  |
@@ -231,6 +232,7 @@
 | [0022-generate-parentheses](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0039-combination-sum) |
 | [0090-subsets-ii](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0090-subsets-ii) |
+| [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Number Theory
 |  |
 | ------- |
@@ -291,6 +293,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
@@ -298,6 +301,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Binary Tree
@@ -305,6 +309,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0572-subtree-of-another-tree) |
 ## DP on Trees
