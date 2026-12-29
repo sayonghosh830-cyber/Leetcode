@@ -293,6 +293,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0572-subtree-of-another-tree) |
@@ -301,6 +302,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0572-subtree-of-another-tree) |
@@ -309,6 +311,7 @@
 | ------- |
 | [0100-same-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0572-subtree-of-another-tree) |
@@ -329,4 +332,12 @@
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0572-subtree-of-another-tree) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
