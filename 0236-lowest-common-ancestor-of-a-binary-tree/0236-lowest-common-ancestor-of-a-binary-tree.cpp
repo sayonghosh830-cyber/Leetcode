@@ -8,8 +8,7 @@ public:
                exists(root->right, target);
     }
 
-    TreeNode* lowestCommonAncestor(TreeNode* root,
-                                  TreeNode* p, TreeNode* q) {
+    TreeNode* lowestCommonAncestor(TreeNode* root, TreeNode* p, TreeNode* q) {
 
         if(root == NULL || root == p || root == q)
             return root;
