@@ -208,6 +208,7 @@
 | [0020-valid-parentheses](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+| [0144-binary-tree-preorder-traversal](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0155-min-stack](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0155-min-stack) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -293,6 +294,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
@@ -302,6 +304,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
@@ -311,6 +314,7 @@
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0100-same-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/sayonghosh830-cyber/Leetcode/tree/master/0257-binary-tree-paths) |
